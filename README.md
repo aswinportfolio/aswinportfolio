@@ -5,9 +5,11 @@
 
 ### 👨‍💻 A Little Bit About Me and My Interests
 ```yaml
-name: Aswin
-located_in: Malappuram, Kerala, India
-current_job: Aspiring FPGA Design Engineer
+name: Aswin P
+located_in: Bengaluru, Karnataka, India
+current_role: Design Verification Trainee at Maven Silicon
+career_goal: RTL Design Engineer
+
 education:
   [
     "B.Tech in Electronics & Communication Engineering",
@@ -16,22 +18,62 @@ education:
 
 fields_of_interest:
   [
-    "VLSI / FPGA Design",
+    "VLSI Design",
+    "RTL Design & Verification",
+    "FPGA Architecture and Programming",
+    "Digital Electronics",
     "Embedded Systems",
-    "IoT",
-    "Computer Vision",
+    "SystemVerilog & UVM",
   ]
 
 technical_background:
   [
-    "Verilog/FSM design on Xilinx Vivado",
-    "ESP32 / STM32 embedded projects",
-    "OpenCV-based computer vision",
+    "Verilog HDL and SystemVerilog",
+    "RTL Design using Xilinx Vivado",
+    "Functional Verification using ModelSim",
+    "FSM, Counters and Sequential Logic Design",
+    "AMBA APB and SPI Protocol",
+    "RTL Synthesis and Linting",
+    "Python and C Programming",
+    "ESP32 / ESP32-CAM Embedded Projects",
+    "OpenCV-based Computer Vision",
   ]
 
-currently_learning: ["Advanced VLSI/FPGA workflows"]
-2026 Goals: ["Land an FPGA Design Engineer role", "Build 3+ new hardware projects"]
-hobbies: ["Add your own here"]
+currently_learning:
+  [
+    "Advanced RTL Design",
+    "SystemVerilog",
+    "Design Verification Methodologies",
+    "UVM",
+    "FPGA Architecture and Implementation",
+  ]
+
+projects:
+  [
+    "APB-Interfaced SPI Master IP Core RTL Design",
+    "Four-Floor Elevator Control System Using Verilog",
+    "Autonomous Manhole / Sewage Cleaning Robot",
+  ]
+
+certifications:
+  [
+    "FPGA Architecture and Programming Using Verilog HDL - NPTEL+ & NIELIT Calicut",
+  ]
+
+volunteer_experience:
+  [
+    "Technical Coordinator - IETE SF, NSSCE",
+    "Technical Mentor - Gear Up Program, NSSCE",
+  ]
+
+2026_goals:
+  [
+    "Secure an RTL Design / Design Verification Engineer role",
+    "Strengthen Verilog and SystemVerilog skills",
+    "Gain practical experience in ASIC and FPGA workflows",
+    "Build more digital hardware design projects",
+  ]
+```
 ```
   
 
