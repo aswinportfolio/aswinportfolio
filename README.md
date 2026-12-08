@@ -65,14 +65,6 @@ volunteer_experience:
     "Technical Coordinator - IETE SF, NSSCE",
     "Technical Mentor - Gear Up Program, NSSCE",
   ]
-
-2026_goals:
-  [
-    "Secure an RTL Design / Design Verification Engineer role",
-    "Strengthen Verilog and SystemVerilog skills",
-    "Gain practical experience in ASIC and FPGA workflows",
-    "Build more digital hardware design projects",
-  ]
 ```
 
 ### 🚀 Featured Projects
