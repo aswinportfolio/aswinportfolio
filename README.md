@@ -67,13 +67,3 @@ volunteer_experience:
   ]
 ```
 
-### 🚀 Featured Projects
-
-- **🔌 APB-Interfaced SPI Master IP Core RTL Design** — Designed an SPI Master IP Core using Verilog HDL and AMBA APB. Implemented baud rate generator, shift register, APB slave interface, and SPI slave control logic. Verified functionality using ModelSim simulation and waveform analysis.
-
-- **🤖 Autonomous Manhole / Sewage Cleaning Robot** — Final-year B.Tech project using ESP32 and ESP32-CAM. Integrated ultrasonic and moisture sensors with OpenCV-based MOG2 and Canny Edge Detection algorithms for blockage identification and automated waste removal.
-
-- **🔺 Elevator Control System Using Verilog** — Designed and simulated a four-floor elevator controller using Verilog HDL and Xilinx Vivado. Implemented floor selection, movement control, and door operation using digital control logic and functional verification.
-
-> More details and code for each project are pinned below / linked in my repositories.
-
